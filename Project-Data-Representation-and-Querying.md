@@ -31,7 +31,6 @@ Simple, minimalistic, application to showcase art.
 App is used to create, read, update and delete data about sample art pieces (paintings). Gallery section contains information that include Title, Price, Photo. User can add new item using form available in Upload tab of navigation menu. To view items, user can select Gallery tab in navigation menu. There user can edit selected item or remove it. 
 
 # Unfinished Functionality and Issues
-Application run on localhost:3000 after build and implementation of appropriate code. There is need to restart server.js. Server.js is showing error when "node server.js" is run in terminal window.
 Contact form is not sending email. Error is showing in terminal window. 
 
 # Resources
